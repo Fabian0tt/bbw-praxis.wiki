@@ -3,17 +3,17 @@
   
 
 
-Inhalt
-## Planung	
-### Video Planung
-### Zeit Planung
-27.08	3
-03.09	3
-10.09	3
-17.09	3
-24.09	3
-01.10	3
-08.10	3
+## Inhalt
+Planung	
+Video Planung
+Zeit Planung
+27.08
+03.09
+10.09
+17.09
+24.09
+01.10
+08.10
 
 
  Planung
