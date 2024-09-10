@@ -17,7 +17,7 @@ Zeit Planung
 
 
 ## Planung
-Zuerst erstelle ich ein Wireframe zu meiner Fussball seite.
+Zuerst erstelle ich ein Wireframe zu meiner Fussball Seite.
 
 
 
