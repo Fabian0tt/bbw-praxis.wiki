@@ -16,5 +16,5 @@ Ich arbeite an meiner Planung, ich plane wann ich was mache. Ich habe Github ein
 ## 10.September
 Ich plane was für Bilder und Videoaufnahmen ich für meine Bildergallerie und mein Video erstellen will und was für eine Animation ich in meiner Webseite dazu einfügen will. Ich habe bei Github ein Projekt gemacht und im Wiki mein Journal gestartet.
 
-17. September
+## 17. September
 Ich habe meine ganze Planung und mein ganzes Github besser organisiert und verschönert
