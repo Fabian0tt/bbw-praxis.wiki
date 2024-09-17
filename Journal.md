@@ -10,4 +10,11 @@ Ich habe ein Wireframe erstellt.
 ![wireframe](https://github.com/user-attachments/assets/7c1d6d35-33b7-4e4d-aa85-6b8beb23233f) 
 ![wireframe](https://github.com/user-attachments/assets/badb5aa4-ba9b-4332-807e-0d01d4efc535)
 
+## 3. September
+Ich arbeite an meiner Planung, ich plane wann ich was mache. Ich habe Github eingestellt und ein bisschen angefangen damit klar zu kommen.
 
+## 10.September
+Ich plane was für Bilder und Videoaufnahmen ich für meine Bildergallerie und mein Video erstellen will und was für eine Animation ich in meiner Webseite dazu einfügen will. Ich habe bei Github ein Projekt gemacht und im Wiki mein Journal gestartet.
+
+17. September
+Ich habe meine ganze Planung und mein ganzes Github besser organisiert und verschönert
