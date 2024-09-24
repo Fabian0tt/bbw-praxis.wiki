@@ -1,4 +1,3 @@
-# Journal
 
 ## 20. August
 Ich habe ein Thema für meine Webseite gefunden.
