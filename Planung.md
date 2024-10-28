@@ -1,37 +1,18 @@
 # Fussball
-
-  
-
-
-## Inhalt
-### Planung	
-Ich Plane zuerst, wie ich mein ganzes Projekt gestallten will. Dabei werde ich als erstes einen Zeitplan erstellen, an den ich mich versuche zu halten, damit ich alles bis zum Abgabedatum vollständig bereit habe.
-### Video Planung
-
-### Zeit Planung
-27.08
-03.09
-10.09
-17.09
-24.09
-01.10
-08.10
-
-
 ## Planung
-Zuerst erstelle ich ein Wireframe zu meiner Fussball Seite.
+Ich plane zuerst, wie ich mein ganzes Projekt gestallten will. Dabei werde ich als erstes einen Zeitplan erstellen, an den ich mich versuche zu halten, damit ich alles bis zum Abgabedatum vollständig bereit habe. Dann werde ich ein Wireframe zu meiner Fussball Seite erstellen und dabei herausfinden, was für einen Inhalt auf meiner Webseite enthalten soll. Danach werde ich meine Videos und Bilder für die Galerie planen. Dann werde ich die Video und Bilderelemente machen und nebenbei die Struktur meiner Webseite im Frontend aufbauen. Wenn ich alle Elemente habe, werde ich die Webseite vollständig gestalten und zum Schluss noch eine Animation in die Webseite einbauen.
 
 
 
 ## Video Planung
-Ich mache ein Video wie ich den Ball jongliere, aufs Tor schiesse, lange Pässe spiele, ich erkläre wie man einen Trick macht
+Ich erstelle ein Video indem ich einen Ball jongliere, indem ich aufs Tor schiesse und lange Pässe spiele. Dazu werde ich erkläre wie man ein paar spezifische Tricks macht, welche ich am liebsten benutze und welche am effektivsten sind. Dazu werde ich so viele Videos wie möglich von meinen eigenen Spielen sammeln.
 ## Zeit Planung
 ### 27.08
 Wireframe
 ### 03.09
-Video planung, Zeitplan
+Video Planung, Zeitplan
 ### 10.09
-Bildergallerieplanung
+Bildergalerieplanung
 ### 17.09
 Videoelemente, Bilderelemente
 ### 24.09
