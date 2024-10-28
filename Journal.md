@@ -17,3 +17,7 @@ Ich plane was für Bilder und Videoaufnahmen ich für meine Bildergallerie und m
 
 ## 17. September
 Ich habe meine ganze Planung und mein ganzes Github besser organisiert und verschönert
+
+## 24. September
+
+## 22. Oktober
