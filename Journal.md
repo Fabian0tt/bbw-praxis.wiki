@@ -1,7 +1,7 @@
 
 ## 20. August
 Ich habe ein Thema für meine Webseite gefunden.
-Ich mache eine Fussballwebseite
+Ich mache eine Fussballwebseite, dabei benutze ich Bilder und Videos bei denen ich selbst Fussball spiele.
 
 ## 27. August
 Ich habe ein Wireframe erstellt.
