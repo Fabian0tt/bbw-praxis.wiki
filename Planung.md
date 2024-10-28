@@ -8,11 +8,11 @@ Ich plane zuerst, wie ich mein ganzes Projekt gestallten will. Dabei werde ich a
 Ich erstelle ein Video indem ich einen Ball jongliere, indem ich aufs Tor schiesse und lange Pässe spiele. Dazu werde ich erkläre wie man ein paar spezifische Tricks macht, welche ich am liebsten benutze und welche am effektivsten sind. Dazu werde ich so viele Videos wie möglich von meinen eigenen Spielen sammeln.
 ## Zeit Planung
 ### 27.08
-Wireframe
+Ich werde ein Wireframe zu meiner Webseite erstellen
 ### 03.09
-Video Planung, Zeitplan
+Ich werde mein Video planen und einen Zeitplan erstellen
 ### 10.09
-Bildergalerieplanung
+Ich plane die Bildergalerie und überlege mir was für Bilder ich benutzen möchte
 ### 17.09
 Videoelemente, Bilderelemente
 ### 24.09
