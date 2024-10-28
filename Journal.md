@@ -1,7 +1,7 @@
 
 ## 20. August
 Ich habe ein Thema für meine Webseite gefunden.
-Ich mache eine Fussballwebseite, dabei benutze ich Bilder und Videos bei denen ich selbst Fussball spiele. Dazu erkläre ich welche Positionen es im Fussball gibt und was ihre wichtigsten Eigenschaften sind. Zusätzlich erkläre ich die Regeln im Fussball und gebe Tips für Leute die nicht oft Fussball spielen.
+Ich mache eine Fussballwebseite, dabei benutze ich Bilder und Videos bei denen ich selbst Fussball spiele und schreibe einen kurzen Text zu Fussball. Dazu erkläre ich welche Positionen es im Fussball gibt und was ihre wichtigsten Eigenschaften sind. Zusätzlich erkläre ich die Regeln im Fussball und gebe Tips für Leute die nicht oft Fussball spielen.
 
 ## 27. August
 Ich habe ein Wireframe erstellt.
