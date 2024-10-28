@@ -14,11 +14,11 @@ Ich werde mein Video planen und einen Zeitplan erstellen
 ### 10.09
 Ich plane die Bildergalerie und überlege mir was für Bilder ich benutzen möchte
 ### 17.09
-Videoelemente, Bilderelemente
+Ich werde damit beginnen Videoelemente zu sammeln und selbst welche zu erstellen.
 ### 24.09
-Programmieren, Animation
-### 01.10
-Programmieren
-### 08.10
-Präsentation, abgabe
+Ich werde die Animation planen und Bilderelemente erstellen.
+### 22.10
+Ich werde damit beginnen das Frontend zu Programmieren.
+### 29.10
+Ich werde die Planung fertig gestellt und abgegeben haben.
 
