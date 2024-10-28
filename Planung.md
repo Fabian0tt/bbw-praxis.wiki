@@ -5,7 +5,9 @@
 
 ## Inhalt
 ### Planung	
+Ich Plane zuerst, wie ich mein ganzes Projekt gestallten will. Dabei werde ich als erstes einen Zeitplan erstellen, an den ich mich versuche zu halten, damit ich alles bis zum Abgabedatum vollständig bereit habe.
 ### Video Planung
+
 ### Zeit Planung
 27.08
 03.09
