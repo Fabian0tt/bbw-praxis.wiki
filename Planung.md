@@ -1,4 +1,4 @@
-![Storyboard1](https://1drv.ms/i/c/502fee5d4a5b31fd/EaPQDp4Y4bdJq-YB-wah2IcB3EEC0eBVX2ICDntZCKJ4aw?e=CTaNrB)# Fussball
+# Fussball
 ## Planung
 Ich plane zuerst, wie ich mein ganzes Projekt gestallten will. Dabei werde ich als erstes einen Zeitplan erstellen, an den ich mich versuche zu halten, damit ich alles bis zum Abgabedatum vollständig bereit habe. Dann werde ich ein Wireframe zu meiner Fussball Seite erstellen und dabei herausfinden, was für einen Inhalt auf meiner Webseite enthalten soll. Danach werde ich meine Videos und Bilder für die Galerie planen. Dann werde ich die Video und Bilderelemente machen und nebenbei die Struktur meiner Webseite im Frontend aufbauen. Wenn ich alle Elemente habe, werde ich die Webseite vollständig gestalten und zum Schluss noch eine Animation in die Webseite einbauen.
 
@@ -6,8 +6,8 @@ Ich plane zuerst, wie ich mein ganzes Projekt gestallten will. Dabei werde ich a
 Ich erstelle Bilder, bei denen ich Fussball spiele, allgemein Bilder wenn ich auf dem Fussballplatz bin, Situationen und Bilder, die ich ästhetisch finde. Dazu werde ich möglichst viele Bilder, die von mir während dem spielen gemacht werden sammeln und hinzufügen. 
 ### Storyboard
 Ich mache Bilder von meinen eigenen Aktionen, die Bilder folgen aufeinander und sind dann ähnlich wie ein Video. Als nächstes benutze ich alle Bilder, die ich selbst gemacht habe als ich im Stadion oder selbst auf dem Fussballplatz war. Die Bildergalerie wird man mit einem Pfeil weiter klicken können.
-![storyboardbild](https://1drv.ms/i/c/502fee5d4a5b31fd/EaPQDp4Y4bdJq-YB-wah2IcB3EEC0eBVX2ICDntZCKJ4aw?e=LKMbq3)
-![storyboard2](Sotryboard 2.jpg)
+![storyboardbild](https://github.com/Fabian0tt/bbw-praxis/blob/a0ba5fba355a0d567a9923134b0e14c0d39f1e96/Storyboard%201.jpg)
+![storyboard2](https://github.com/Fabian0tt/bbw-praxis/blob/a0ba5fba355a0d567a9923134b0e14c0d39f1e96/Sotryboard%202.jpg)
 ## Video Planung
 Ich erstelle ein Video indem ich einen Ball jongliere, indem ich aufs Tor schiesse und lange Pässe spiele. Dazu werde ich erkläre wie man ein paar spezifische Tricks macht, welche ich am liebsten benutze und welche am effektivsten sind. Dazu werde ich so viele Videos wie möglich von meinen eigenen Spielen sammeln.
 ### Storyboard
