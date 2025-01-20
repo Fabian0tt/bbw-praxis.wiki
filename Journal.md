@@ -23,3 +23,36 @@ Ich habe ein paar VIdeoelemente gesammelt, die ich für die Webseite benutzen k�
 
 ## 22. Oktober
 Ich habe damit begonnen, mein Frontend aufzubauen. Es ist noch nichts wirklich zu erkennen, deshalb werde ich versuchen beim nächsten Mal eine erkennbare Struktur zu erstellen. Als nächstes werde ich versuchen, mehr Videoaufnahmen und Bilder für meine Seite zu sammeln und selbst zu erstellen. Dazu werde ich nebenbei mein Frontend aufbauen.
+
+## 29. Oktober
+Ich habe meine Planung noch einmal überarbeitet und sichergestellt, dass ich alles nötige bereit habe um mit meiner Webseite richtig los zu legen.
+
+## 5. November
+Ich habe die Startseite meiner Webseite fertiggestellt und mit der Galerie Gestaltung und einfügung von meinen Bildern begonnen.
+
+## 12. November
+Ich habe weitere Bilder geschossen und gesammelt und heute in meine Galerie eingefügt, ich habe ebenfalls begonnen mit einem Versuch, einen Ball auf meiner Seite beim scrollen rollen zu lassen.
+
+## 19. November
+Ich hatte Probleme mit meinem github, da ich ausversehen 2 branches mit 2 verschiedenen Projekten gemacht habe. Ich hatte ein anderes Projekt als dass, das ich für die Webseite brauchte im main und mein fussball-webseite Projekt hatte ich in einem masters. Ich habe sehr lange daran gearbeitet, bis ich alles so eingestellt habe, dass ich schlussendlich wieder im fussball-webseite Projekt commits machen konnte.
+
+## 26. November
+Ich habe die Galerie ein bisschen gefüllt und nebenbei mit den Positionen begonnen.
+
+## 3. Dezember
+Ich habe es hingebracht, ein Spielfeld auf meine Seite zu visualisieren, jedoch bin ich mir noch nicht ganz im klaren, wie ich jetzt die Positionen aufs Feld bringe.
+
+## 10. Dezember
+Ich habe mit hilfe von Chatgpt die wichtigsten Positionen aufs Spielfeld gebracht und mit Abkürzungen beschriftet.
+
+## 17. Dezember
+Ich habe die Positionen Seiten verschönert und ihr Bechreibungen der Positionen gegeben. Dazu habe ich versucht, Bilder von Spielern, die auf dieser Position spielen in die Position einzufügen, habe es jedoch noch nicht geschaft.
+
+## 7. Januar
+Ich habe mit Chatgpt hingekriegt, Bilder von Spielern, die auf dieser Position spielen in die Position einzufügen. Dazu habe ich die Tips Seite begonnen
+
+## 14. Januar
+Ich habe mit hilfe von Chatgpt einen Ball auf die Positionen Seite gemacht, der beim scrollen auf der linken Seite ein bisschen Richtung Mitte rollt.
+
+## 20. Januar 
+Ich habe bemerkt, dass ich vergessen habe mein Video zu machen, weshalb ich zuhause verschiedene Videoclips gemacht und solche die ich schon hatte genommen habe und sie zusammengeschnitten habe und somit die Tips Seite verbessert.
